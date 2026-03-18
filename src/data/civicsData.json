@@ -1,0 +1,4074 @@
+[
+  {
+    "id": 1,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "What is the form of government of the United States?",
+      "zh": "美国政府是什么政体？"
+    },
+    "answers": [
+      {
+        "en": "Republic",
+        "zh": "共和国"
+      },
+      {
+        "en": "Constitution-based federal republic",
+        "zh": "基于宪法的联邦共和国"
+      },
+      {
+        "en": "Representative democracy",
+        "zh": "民主代议制"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 2,
+    "special": true,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "What is the supreme law of the land?",
+      "zh": "美国最高层级法律为何？"
+    },
+    "answers": [
+      {
+        "en": "(U.S.) Constitution",
+        "zh": "宪法"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 3,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "Name one thing the U.S. Constitution does.",
+      "zh": "请写出一件美国宪法做的事。"
+    },
+    "answers": [
+      {
+        "en": "Forms the government",
+        "zh": "组建政府"
+      },
+      {
+        "en": "Defines powers of government",
+        "zh": "定义政府权力"
+      },
+      {
+        "en": "Defines the parts of government",
+        "zh": "定义政府部门"
+      },
+      {
+        "en": "Protects the rights of the people",
+        "zh": "保护人民权利"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 4,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "The U.S. Constitution starts with the words “We the People.” What does “We the People” mean?",
+      "zh": "美国宪法以“我们，人民”开头。“我们，人民”是什么意思？"
+    },
+    "answers": [
+      {
+        "en": "Self-government",
+        "zh": "自治"
+      },
+      {
+        "en": "Popular sovereignty",
+        "zh": "人民主权"
+      },
+      {
+        "en": "Consent of the governed",
+        "zh": "被统治者的同意"
+      },
+      {
+        "en": "People should govern themselves",
+        "zh": "人们应自我统治"
+      },
+      {
+        "en": "(Example of) social contract",
+        "zh": "社会契约（示例）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 5,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "How are changes made to the U.S. Constitution?",
+      "zh": "美国宪法由哪些变动？"
+    },
+    "answers": [
+      {
+        "en": "Amendments",
+        "zh": "修订"
+      },
+      {
+        "en": "The amendment process",
+        "zh": "修订过程"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 6,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "What does the Bill of Rights protect?",
+      "zh": "权利法案保护了什么？"
+    },
+    "answers": [
+      {
+        "en": "(The basic) rights of Americans",
+        "zh": "美国人的（基本）权利"
+      },
+      {
+        "en": "(The basic) rights of people living in the United States",
+        "zh": "生活在美国的人的（基本）权利"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 7,
+    "special": true,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "How many amendments does the U.S. Constitution have?",
+      "zh": "宪法有多少条修订案？"
+    },
+    "answers": [
+      {
+        "en": "Twenty-seven (27)",
+        "zh": "二十七条（27）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 8,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "Why is the Declaration of Independence important?",
+      "zh": "《独立宣言》有什么重要性？"
+    },
+    "answers": [
+      {
+        "en": "It says America is free from British control.",
+        "zh": "它声明了美国不再由英国控制。"
+      },
+      {
+        "en": "It says all people are created equal.",
+        "zh": "它声明所有人生而平等。"
+      },
+      {
+        "en": "It identifies inherent rights.",
+        "zh": "它强调人生来就有的权利。"
+      },
+      {
+        "en": "It identifies individual freedoms.",
+        "zh": "它强调人的自由"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 9,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "What founding document said the American colonies were free from Britain?",
+      "zh": "哪一创始文件说美国殖民地摆脱了英国的统治？"
+    },
+    "answers": [
+      {
+        "en": "Declaration of Independence",
+        "zh": "《独立宣言》"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 10,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "Name two important ideas from the Declaration of Independence and the U.S. Constitution.",
+      "zh": "从《独立宣言》和《美国宪法》中列举两个重要的思想。"
+    },
+    "answers": [
+      {
+        "en": "Equality",
+        "zh": "平等"
+      },
+      {
+        "en": "Liberty",
+        "zh": "自由"
+      },
+      {
+        "en": "Social contract",
+        "zh": "社会契约"
+      },
+      {
+        "en": "Natural rights",
+        "zh": "自然权利"
+      },
+      {
+        "en": "Limited government",
+        "zh": "有限政府"
+      },
+      {
+        "en": "Self-government",
+        "zh": "自治"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 11,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "The words “Life, Liberty, and the pursuit of Happiness” are in what founding document?",
+      "zh": "什么创始文件中有“生命，自由以及追求幸福”？"
+    },
+    "answers": [
+      {
+        "en": "Declaration of Independence",
+        "zh": "《独立宣言》"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 12,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "What is the economic system of the United States?",
+      "zh": "美国的经济体制是什么？"
+    },
+    "answers": [
+      {
+        "en": "Capitalism",
+        "zh": "资本主义"
+      },
+      {
+        "en": "Free market economy",
+        "zh": "自由市场经济"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 13,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "What is the rule of law?",
+      "zh": "法治是什么？"
+    },
+    "answers": [
+      {
+        "en": "Everyone must follow the law.",
+        "zh": "每个人都必须遵循法律。"
+      },
+      {
+        "en": "Leaders must obey the law.",
+        "zh": "领导者必须守法。"
+      },
+      {
+        "en": "Government must obey the law.",
+        "zh": "政府必须守法。"
+      },
+      {
+        "en": "No one is above the law.",
+        "zh": "任何人都不得凌驾于法律之上。"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 14,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "Many documents influenced the U.S. Constitution. Name one.",
+      "zh": "很多文件影响了美国宪法。说出一个。"
+    },
+    "answers": [
+      {
+        "en": "Declaration of Independence",
+        "zh": "独立宣言"
+      },
+      {
+        "en": "Articles of Confederation",
+        "zh": "联邦条款"
+      },
+      {
+        "en": "Federalist Papers",
+        "zh": "联邦党人文集"
+      },
+      {
+        "en": "Anti-Federalist Papers",
+        "zh": "反联邦党人文集"
+      },
+      {
+        "en": "Virginia Declaration of Rights",
+        "zh": "弗吉尼亚权利宣言"
+      },
+      {
+        "en": "Fundamental Orders of Connecticut",
+        "zh": "康涅狄格州的基本命令"
+      },
+      {
+        "en": "Mayflower Compact",
+        "zh": "五月花契约"
+      },
+      {
+        "en": "Iroquois Great Law of Peace",
+        "zh": "易洛魁大和平法"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 15,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "A: Principles of American Government",
+      "zh": "A: 美国政府的原理"
+    },
+    "question": {
+      "en": "There are three branches of government. Why?",
+      "zh": "政府有三个分支。为什么？"
+    },
+    "answers": [
+      {
+        "en": "So one part does not become too powerful",
+        "zh": "任何一部分不会变得过于强大"
+      },
+      {
+        "en": "Checks and balances",
+        "zh": "制衡与平衡"
+      },
+      {
+        "en": "Separation of powers",
+        "zh": "分权B:SystemofGovernmentB:政府体制"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 16,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Name the three branches of government.",
+      "zh": "说出政府的三个分支。"
+    },
+    "answers": [
+      {
+        "en": "Legislative, executive, and judicial",
+        "zh": "立法，行政和司法"
+      },
+      {
+        "en": "Congress, president, and the courts",
+        "zh": "国会，总统和法院"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 17,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "The President of the United States is in charge of which branch of government?",
+      "zh": "美国总统负责哪个政府部门？"
+    },
+    "answers": [
+      {
+        "en": "Executive branch",
+        "zh": "行政机关"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 18,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "What part of the federal government writes laws?",
+      "zh": "联邦政府的哪一部分制定法律？"
+    },
+    "answers": [
+      {
+        "en": "(U.S.) Congress",
+        "zh": "美国国会"
+      },
+      {
+        "en": "(U.S. or national) legislature",
+        "zh": "(美国或国家）立法机构"
+      },
+      {
+        "en": "Legislative branch",
+        "zh": "立法分支"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 19,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "What are the two parts of the U.S. Congress?",
+      "zh": "美国国会的两个部分是什么"
+    },
+    "answers": [
+      {
+        "en": "Senate and House (of Representatives)",
+        "zh": "参议院和众议院（代表）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 20,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Name one power of the U.S. Congress.",
+      "zh": "说出美国国会的一项权力。"
+    },
+    "answers": [
+      {
+        "en": "Writes laws",
+        "zh": "制定法律"
+      },
+      {
+        "en": "Declares war",
+        "zh": "宣战"
+      },
+      {
+        "en": "Makes the federal budget",
+        "zh": "制定联邦预算"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 21,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "How many U.S. senators are there?",
+      "zh": "有多少名美国参议员？"
+    },
+    "answers": [
+      {
+        "en": "One hundred (100)",
+        "zh": "一百名（100）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 22,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "How long is a term for a U.S. senator?",
+      "zh": "参议员的任期有多长？"
+    },
+    "answers": [
+      {
+        "en": "Six (6) years",
+        "zh": "六年（6年）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 23,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Who is one of your state’s U.S. senators now?",
+      "zh": "您所在州现任的一位联邦参议员是谁？"
+    },
+    "answers": [
+      {
+        "en": "Answers will vary. [District of Columbia residents and residents of U.S. territories should answer that D.C. (orthe territory where the applicant lives) has no U.S. senators.]",
+        "zh": "答案因州而异。[哥伦比亚特区居民和美国领地居民应回答：华盛顿特区或其所居住领地没有美国参议员。]"
+      }
+    ],
+    "is_dynamic": true
+  },
+  {
+    "id": 24,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "How many voting members are in the House of Representatives?",
+      "zh": "众议院有多少投票成员？"
+    },
+    "answers": [
+      {
+        "en": "Four hundred thirty-five (435)",
+        "zh": "四百三十五名（435）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 25,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "How long is a term for a member of the House of Representatives?",
+      "zh": "众议员任期多长时间？"
+    },
+    "answers": [
+      {
+        "en": "Two (2) years",
+        "zh": "两年（2年）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 26,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Why do U.S. representatives serve shorter terms than U.S. senators?",
+      "zh": "为什么美国众议员的任期比参议员的任期短？"
+    },
+    "answers": [
+      {
+        "en": "To more closely follow public opinion",
+        "zh": "为了紧跟公众舆论"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 27,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "How many senators does each state have?",
+      "zh": "每个州有多少名参议员？"
+    },
+    "answers": [
+      {
+        "en": "Two (2)",
+        "zh": "两名（2名）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 28,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Why does each state have two senators?",
+      "zh": "为什么每州有名参议员？"
+    },
+    "answers": [
+      {
+        "en": "Equal representation (for small states)",
+        "zh": "平等代表制（适用于小州）"
+      },
+      {
+        "en": "The Great Compromise (Connecticut Compromise)",
+        "zh": "大妥协（康涅狄格州妥协）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 29,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Name your U.S. representative.",
+      "zh": "说出您的美国代表名字。"
+    },
+    "answers": [
+      {
+        "en": "Answers will vary. [Residents of territories with nonvoting Delegates or Resident Commissioners may providethe name of that Delegate or Commissioner. Also acceptable is any statement that the territory has no (voting)representatives in Congress.]",
+        "zh": "答案因居住选区而异。[美国领地居民可提供该领地无投票权代表或驻地专员的姓名；也可回答该领地在国会中没有有投票权的众议员。]"
+      }
+    ],
+    "is_dynamic": true
+  },
+  {
+    "id": 30,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "What is the name of the Speaker of the House of Representatives now?",
+      "zh": "现任众议院议长的名字是什么？"
+    },
+    "answers": [
+      {
+        "en": "Visit uscis.gov/citizenship/testupdates for the name of the Speaker of the House of Representatives.",
+        "zh": "请访问 uscis.gov/citizenship/testupdates 查看现任众议院议长姓名。"
+      }
+    ],
+    "is_dynamic": true
+  },
+  {
+    "id": 31,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Who does a U.S. senator represent?",
+      "zh": "美国参议员代表的是谁？"
+    },
+    "answers": [
+      {
+        "en": "Citizens of their state",
+        "zh": "他们州的公民"
+      },
+      {
+        "en": "People of their state",
+        "zh": "他们所在州的人"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 32,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Who elects U.S. senators?",
+      "zh": "谁来选举美国参议员？"
+    },
+    "answers": [
+      {
+        "en": "Citizens from their state",
+        "zh": "每个州的公民"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 33,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Who does a member of the House of Representatives represent?",
+      "zh": "众议院的议员代表的是谁？"
+    },
+    "answers": [
+      {
+        "en": "Citizens in their (congressional) district",
+        "zh": "其（国会）地区的公民"
+      },
+      {
+        "en": "Citizens in their district",
+        "zh": "其地区的公民"
+      },
+      {
+        "en": "People from their (congressional) district",
+        "zh": "来自他们（国会）选区的人"
+      },
+      {
+        "en": "People in their district",
+        "zh": "他们所在地区的人"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 34,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Who elects members of the House of Representatives?",
+      "zh": "谁来选举众议院议员？"
+    },
+    "answers": [
+      {
+        "en": "Citizens from their (congressional) district",
+        "zh": "来自（国会）区的公民"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 35,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Some states have more representatives than other states. Why?",
+      "zh": "为什么有些州的代表比其他州多？"
+    },
+    "answers": [
+      {
+        "en": "(Because of) the state’s population",
+        "zh": "(因为）該州的人口"
+      },
+      {
+        "en": "(Because) they have more people",
+        "zh": "(因为）他们有更多人"
+      },
+      {
+        "en": "(Because) some states have more people",
+        "zh": "(因为）一些州有更多人"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 36,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "The President of the United States is elected for how many years?",
+      "zh": "我们选举总统任期为多少年？"
+    },
+    "answers": [
+      {
+        "en": "Four (4) years",
+        "zh": "四年（4)"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 37,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "The President of the United States can serve only two terms. Why?",
+      "zh": "美国总统只能担任两个任期。为什么？"
+    },
+    "answers": [
+      {
+        "en": "(Because of) the 22nd Amendment",
+        "zh": "(因为）第条修正案"
+      },
+      {
+        "en": "To keep the president from becoming too powerful",
+        "zh": "防止总统权力过大"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 38,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "What is the name of the President of the United States now?",
+      "zh": "现任美国总统的名字是什么？"
+    },
+    "answers": [
+      {
+        "en": "Visit uscis.gov/citizenship/testupdates for the name of the President of the United States.",
+        "zh": "请访问 uscis.gov/citizenship/testupdates 查看现任美国总统姓名。"
+      }
+    ],
+    "is_dynamic": true
+  },
+  {
+    "id": 39,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "What is the name of the Vice President of the United States now?",
+      "zh": "现任美国副总统的名字是什么？"
+    },
+    "answers": [
+      {
+        "en": "Visit uscis.gov/citizenship/testupdates for the name of the Vice President of the United States.",
+        "zh": "请访问 uscis.gov/citizenship/testupdates 查看现任美国副总统姓名。"
+      }
+    ],
+    "is_dynamic": true
+  },
+  {
+    "id": 40,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "If the president can no longer serve, who becomes president?",
+      "zh": "如果总统无法继续履任，谁会成为总统？"
+    },
+    "answers": [
+      {
+        "en": "The Vice President (of the United States)",
+        "zh": "副总統"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 41,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Name one power of the president.",
+      "zh": "说出一个总统的职权。"
+    },
+    "answers": [
+      {
+        "en": "Signs bills into law",
+        "zh": "签署法案成为法律"
+      },
+      {
+        "en": "Vetoes bills",
+        "zh": "否决法案"
+      },
+      {
+        "en": "Enforces laws",
+        "zh": "实施法律"
+      },
+      {
+        "en": "Commander in Chief (of the military)",
+        "zh": "(军事）总司令"
+      },
+      {
+        "en": "Chief diplomat",
+        "zh": "首席外交官"
+      },
+      {
+        "en": "Appoints federal judges",
+        "zh": "任命联邦法官"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 42,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Who is Commander in Chief of the U.S. military?",
+      "zh": "谁是军队总司令？"
+    },
+    "answers": [
+      {
+        "en": "The President (of the United States)",
+        "zh": "总统"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 43,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Who signs bills to become laws?",
+      "zh": "谁签署议案将其变成法律？"
+    },
+    "answers": [
+      {
+        "en": "The President (of the United States)",
+        "zh": "总统"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 44,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Who vetoes bills?",
+      "zh": "谁否決法案？"
+    },
+    "answers": [
+      {
+        "en": "The President (of the United States)",
+        "zh": "总统"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 45,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Who appoints federal judges?",
+      "zh": "谁任命联邦法官？"
+    },
+    "answers": [
+      {
+        "en": "The President (of the United States)",
+        "zh": "（美国）总统"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 46,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "The executive branch has many parts. Name one.",
+      "zh": "行政部门包括许多部分。说出一个。"
+    },
+    "answers": [
+      {
+        "en": "President (of the United States)",
+        "zh": "（美国）总统"
+      },
+      {
+        "en": "Cabinet",
+        "zh": "内阁"
+      },
+      {
+        "en": "Federal departments and agencies",
+        "zh": "联邦部门和机构"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 47,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "What does the President’s Cabinet do?",
+      "zh": "总统内阁的职责是什么？"
+    },
+    "answers": [
+      {
+        "en": "Advises the President (of the United States)",
+        "zh": "建议总统"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 48,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "What are two Cabinet-level positions?",
+      "zh": "两个内阁级职位是什么？"
+    },
+    "answers": [
+      {
+        "en": "Attorney General",
+        "zh": "农业部长"
+      },
+      {
+        "en": "Secretary of Agriculture",
+        "zh": "商务部长"
+      },
+      {
+        "en": "Secretary of Commerce",
+        "zh": "国防部长"
+      },
+      {
+        "en": "Secretary of Education",
+        "zh": "教育部长"
+      },
+      {
+        "en": "Secretary of Energy",
+        "zh": "能源部长"
+      },
+      {
+        "en": "Secretary of Health and Human Services",
+        "zh": "卫生与公共事务部部长"
+      },
+      {
+        "en": "Secretary of Homeland Security",
+        "zh": "国土安全部部长"
+      },
+      {
+        "en": "Secretary of Housing and Urban Development",
+        "zh": "住房和城市发展部部长"
+      },
+      {
+        "en": "Secretary of the Interior",
+        "zh": "內政部長"
+      },
+      {
+        "en": "Secretary of Labor",
+        "zh": "劳工部長"
+      },
+      {
+        "en": "Secretary of State",
+        "zh": "国务卿"
+      },
+      {
+        "en": "Secretary of Transportation",
+        "zh": "交通部长"
+      },
+      {
+        "en": "Secretary of the Treasury",
+        "zh": "财政部长"
+      },
+      {
+        "en": "Secretary of Veterans Affairs",
+        "zh": "退伍军人事务部长"
+      },
+      {
+        "en": "Secretary of War (Defense)",
+        "zh": "司法部长"
+      },
+      {
+        "en": "Vice-President",
+        "zh": "副总统"
+      },
+      {
+        "en": "Administrator of the Environmental Protection Agency",
+        "zh": "环境保护局局长"
+      },
+      {
+        "en": "Administrator of the Small Business Administration",
+        "zh": "小企业行政管理局长"
+      },
+      {
+        "en": "Director of the Central Intelligence Agency",
+        "zh": "中央情报局局长"
+      },
+      {
+        "en": "Director of the Office of Management and Budget",
+        "zh": "管理与预算办公室主任"
+      },
+      {
+        "en": "Director of National Intelligence",
+        "zh": "国民情报总监"
+      },
+      {
+        "en": "United States Trade Representative",
+        "zh": "美国贸易代表"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 49,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Why is the Electoral College important?",
+      "zh": "选举团为何重要？"
+    },
+    "answers": [
+      {
+        "en": "It decides who is elected president.",
+        "zh": "它决定谁当选总统。"
+      },
+      {
+        "en": "It provides a compromise between the popular election of the president and congressional selection.",
+        "zh": "在总统大选与国会选举之间做出折衷。"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 50,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "What is one part of the judicial branch?",
+      "zh": "司法部门的一部分是什么？"
+    },
+    "answers": [
+      {
+        "en": "Supreme Court",
+        "zh": "最高法院"
+      },
+      {
+        "en": "Federal Courts",
+        "zh": "联邦法院"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 51,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "What does the judicial branch do?",
+      "zh": "司法部门的职责是什么?"
+    },
+    "answers": [
+      {
+        "en": "Reviews laws",
+        "zh": "审查法律"
+      },
+      {
+        "en": "Explains laws",
+        "zh": "解释法律"
+      },
+      {
+        "en": "Resolves disputes (disagreements) about the law",
+        "zh": "解決争议（分歧）"
+      },
+      {
+        "en": "Decides if a law goes against the (U.S.) Constitution",
+        "zh": "決定法律是否违反宪法"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 52,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "What is the highest court in the United States?",
+      "zh": "美国的最高法院是什么？"
+    },
+    "answers": [
+      {
+        "en": "Supreme Court",
+        "zh": "最高法院"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 53,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "How many seats are on the Supreme Court?",
+      "zh": "最高法院有多少个席位？"
+    },
+    "answers": [
+      {
+        "en": "Nine (9)",
+        "zh": "九名(9)"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 54,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "How many Supreme Court justices are usually needed to decide a case?",
+      "zh": "决定一个案件通常需要多少位最高法院法官？"
+    },
+    "answers": [
+      {
+        "en": "Five (5)",
+        "zh": "五个"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 55,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "How long do Supreme Court justices serve?",
+      "zh": "最高法院大法官任职多长时间？"
+    },
+    "answers": [
+      {
+        "en": "(For) life",
+        "zh": "一生"
+      },
+      {
+        "en": "Lifetime appointment",
+        "zh": "终身任命"
+      },
+      {
+        "en": "(Until) retirement",
+        "zh": "(直到）退休"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 56,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Supreme Court justices serve for life. Why?",
+      "zh": "最高法院大法官终生任期。为什么？"
+    },
+    "answers": [
+      {
+        "en": "To be independent (of politics)",
+        "zh": "独立于（政治）"
+      },
+      {
+        "en": "To limit outside (political) influence",
+        "zh": "限制外部（政治）影响"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 57,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Who is the Chief Justice of the United States now?",
+      "zh": "谁是美国现任首席大法官？"
+    },
+    "answers": [
+      {
+        "en": "Visit uscis.gov/citizenship/testupdates for the name of the Chief Justice of the United States.",
+        "zh": "请访问 uscis.gov/citizenship/testupdates 查看现任美国首席大法官姓名。"
+      }
+    ],
+    "is_dynamic": true
+  },
+  {
+    "id": 58,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Name one power that is only for the federal government.",
+      "zh": "列出仅适用于联邦政府的一种权力。"
+    },
+    "answers": [
+      {
+        "en": "Print paper money",
+        "zh": "印制纸币"
+      },
+      {
+        "en": "Mint coins",
+        "zh": "铸币"
+      },
+      {
+        "en": "Declare war",
+        "zh": "宣战"
+      },
+      {
+        "en": "Create an army",
+        "zh": "建军"
+      },
+      {
+        "en": "Make treaties",
+        "zh": "订立条约"
+      },
+      {
+        "en": "Set foreign policy",
+        "zh": "制定外交政策"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 59,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Name one power that is only for the states.",
+      "zh": "列出仅适用于各州的一种权力。"
+    },
+    "answers": [
+      {
+        "en": "Provide schooling and education",
+        "zh": "提供学校与国民教育"
+      },
+      {
+        "en": "Provide protection (police)",
+        "zh": "提供人民保护（警政部門）"
+      },
+      {
+        "en": "Provide safety (fire departments)",
+        "zh": "提供居住安全（消防部门）"
+      },
+      {
+        "en": "Give a driver’s license",
+        "zh": "提供驾驶执照"
+      },
+      {
+        "en": "Approve zoning and land use",
+        "zh": "批准分区和土地使用"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 60,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "What is the purpose of the 10th Amendment?",
+      "zh": "第十修正案的目的是什么？"
+    },
+    "answers": [
+      {
+        "en": "(It states that the) powers not given to the federal government belong to the states or to the people.",
+        "zh": "(它规定）没有赋予联邦政府的权力属于各州或人民。"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 61,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "Who is the governor of your state now?",
+      "zh": "谁是您所在州的现任州长？"
+    },
+    "answers": [
+      {
+        "en": "Answers will vary. [District of Columbia residents should answer that D.C. does not have a governor.]",
+        "zh": "答案因州而异。[哥伦比亚特区居民应回答：华盛顿特区没有州长。]"
+      }
+    ],
+    "is_dynamic": true
+  },
+  {
+    "id": 62,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "B: System of Government",
+      "zh": "B: 政府制度"
+    },
+    "question": {
+      "en": "What is the capital of your state?",
+      "zh": "您所在州的首府是什么？"
+    },
+    "answers": [
+      {
+        "en": "Answers will vary. [District of Columbia residents should answer that D.C. is not a state and does not have acapital. Residents of U.S. territories should name the capital of the territory.]",
+        "zh": "答案因州而异。[哥伦比亚特区居民应回答：华盛顿特区不是州，因此没有州首府。美国领地居民应回答其居住领地的首府。]"
+      }
+    ],
+    "is_dynamic": true
+  },
+  {
+    "id": 63,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "C: Rights and Responsibilities",
+      "zh": "C: 权利与责任"
+    },
+    "question": {
+      "en": "There are four amendments to the U.S. Constitution about who can vote. Describe one of them.",
+      "zh": "《美国宪法》中有四项关于谁可以投票的修正案。描述其中一项。"
+    },
+    "answers": [
+      {
+        "en": "Citizens eighteen (18) and older (can vote).",
+        "zh": "18岁及以上的公民可以投票。"
+      },
+      {
+        "en": "You don’t have to pay (a poll tax) to vote.",
+        "zh": "投票不需要缴纳人头税。"
+      },
+      {
+        "en": "Any citizen can vote. (Women and men can vote.)",
+        "zh": "任何公民都可以投票。（女性和男性都可以投票。）"
+      },
+      {
+        "en": "A male citizen of any race (can vote).",
+        "zh": "任何种族的男性公民都可以投票。"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 64,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "C: Rights and Responsibilities",
+      "zh": "C: 权利与责任"
+    },
+    "question": {
+      "en": "Who can vote in federal elections, run for federal office, and serve on a jury in the United States?",
+      "zh": "什么人可以在联邦选举中投票，竞选联邦公职并在美国担任陪审团？"
+    },
+    "answers": [
+      {
+        "en": "Citizens",
+        "zh": "公民"
+      },
+      {
+        "en": "Citizens of the United States",
+        "zh": "美国的公民"
+      },
+      {
+        "en": "U.S. citizens",
+        "zh": "美国公民"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 65,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "C: Rights and Responsibilities",
+      "zh": "C: 权利与责任"
+    },
+    "question": {
+      "en": "What are three rights of everyone living in the United States?",
+      "zh": "住在美国的任何人都有的三个权利是什么？"
+    },
+    "answers": [
+      {
+        "en": "Freedom of expression",
+        "zh": "表达的自由"
+      },
+      {
+        "en": "Freedom of speech",
+        "zh": "言论的自由"
+      },
+      {
+        "en": "Freedom of assembly",
+        "zh": "集会的自由"
+      },
+      {
+        "en": "Freedom to petition the government",
+        "zh": "向政府请愿的自由"
+      },
+      {
+        "en": "Freedom of religion",
+        "zh": "宗教的自由"
+      },
+      {
+        "en": "The right to bear arms",
+        "zh": "携带武器的自由"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 66,
+    "special": true,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "C: Rights and Responsibilities",
+      "zh": "C: 权利与责任"
+    },
+    "question": {
+      "en": "What do we show loyalty to when we say the Pledge of Allegiance?",
+      "zh": "当念效忠誓词的时候，我们向什么表示忠诚？"
+    },
+    "answers": [
+      {
+        "en": "The United States",
+        "zh": "美国"
+      },
+      {
+        "en": "The flag",
+        "zh": "国旗"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 67,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "C: Rights and Responsibilities",
+      "zh": "C: 权利与责任"
+    },
+    "question": {
+      "en": "Name two promises that new citizens make in the Oath of Allegiance.",
+      "zh": "列举两个新公民在效忠誓言中所作的承诺。"
+    },
+    "answers": [
+      {
+        "en": "Give up loyalty to other countries",
+        "zh": "放弃对他国的忠诚"
+      },
+      {
+        "en": "Defend the (U.S.) Constitution",
+        "zh": "保护（美国）宪法"
+      },
+      {
+        "en": "Obey the laws of the United States",
+        "zh": "遵守美国法律"
+      },
+      {
+        "en": "Serve in the military (if needed)",
+        "zh": "服务美国军队(必要时)"
+      },
+      {
+        "en": "Serve (help, do important work for) the nation (if needed)",
+        "zh": "(必要时)为国家服务(从事重要工作)"
+      },
+      {
+        "en": "Be loyal to the United States",
+        "zh": "效忠于美国"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 68,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "C: Rights and Responsibilities",
+      "zh": "C: 权利与责任"
+    },
+    "question": {
+      "en": "How can people become United States citizens?",
+      "zh": "如何才能成为美国公民？"
+    },
+    "answers": [
+      {
+        "en": "Be born in the United States, under the conditions set by the 14th Amendment",
+        "zh": "在美国出生，符合第十四修正案规定的条件"
+      },
+      {
+        "en": "Naturalize",
+        "zh": "衍生公民身份"
+      },
+      {
+        "en": "Derive citizenship (under conditions set by Congress)",
+        "zh": "根据国会规定的条件获得公民身份"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 69,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "C: Rights and Responsibilities",
+      "zh": "C: 权利与责任"
+    },
+    "question": {
+      "en": "What are two examples of civic participation in the United States?",
+      "zh": "请举两个美国公民参与国家事务的例子？"
+    },
+    "answers": [
+      {
+        "en": "Vote",
+        "zh": "投票"
+      },
+      {
+        "en": "Run for office",
+        "zh": "竞选公职"
+      },
+      {
+        "en": "Join a political party",
+        "zh": "加入政党"
+      },
+      {
+        "en": "Help with a campaign",
+        "zh": "帮助竞选活动"
+      },
+      {
+        "en": "Join a civic group",
+        "zh": "加入公民团体"
+      },
+      {
+        "en": "Join a community group",
+        "zh": "加入社区团体"
+      },
+      {
+        "en": "Give an elected official your opinion (on an issue)",
+        "zh": "向民选官员发表您的意见（关于问题）"
+      },
+      {
+        "en": "Contact elected officials",
+        "zh": "与民选官员联系"
+      },
+      {
+        "en": "Support or oppose an issue or policy",
+        "zh": "支持或反对某个问题或政策"
+      },
+      {
+        "en": "Write to a newspaper",
+        "zh": "为报纸供稿"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 70,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "C: Rights and Responsibilities",
+      "zh": "C: 权利与责任"
+    },
+    "question": {
+      "en": "What is one way Americans can serve their country?",
+      "zh": "美国人为国家服务的一种方式是什么？"
+    },
+    "answers": [
+      {
+        "en": "Vote",
+        "zh": "投票"
+      },
+      {
+        "en": "Pay taxes",
+        "zh": "交税"
+      },
+      {
+        "en": "Obey the law",
+        "zh": "遵守法律"
+      },
+      {
+        "en": "Serve in the military",
+        "zh": "在军队中服役"
+      },
+      {
+        "en": "Run for office",
+        "zh": "竞选公职"
+      },
+      {
+        "en": "Work for local, state, or federal government",
+        "zh": "为地方、州或联邦政府工作"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 71,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "C: Rights and Responsibilities",
+      "zh": "C: 权利与责任"
+    },
+    "question": {
+      "en": "Why is it important to pay federal taxes?",
+      "zh": "为什么要缴纳联邦税？"
+    },
+    "answers": [
+      {
+        "en": "Required by law",
+        "zh": "这是法律规定的"
+      },
+      {
+        "en": "All people pay to fund the federal government",
+        "zh": "所有的人都要支付联邦政府的资金"
+      },
+      {
+        "en": "Required by the (U.S.) Constitution (16th Amendment)",
+        "zh": "由（美国）所要求宪法(第十六修正案)"
+      },
+      {
+        "en": "Civic duty",
+        "zh": "公民义务"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 72,
+    "special": false,
+    "category": {
+      "en": "AMERICAN GOVERNMENT",
+      "zh": "美国政府"
+    },
+    "section": {
+      "en": "C: Rights and Responsibilities",
+      "zh": "C: 权利与责任"
+    },
+    "question": {
+      "en": "It is important for all men age 18 through 25 to register for the Selective Service. Name one reason why.",
+      "zh": "所有至岁的男子都必须登记参加选拔服务。说出一个原因。"
+    },
+    "answers": [
+      {
+        "en": "Required by law",
+        "zh": "这是法律规定的"
+      },
+      {
+        "en": "Civic duty",
+        "zh": "公民义务"
+      },
+      {
+        "en": "Makes the draft fair, if needed",
+        "zh": "如果需要的话，可以使选举公平"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 73,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "The colonists came to America for many reasons. Name one.",
+      "zh": "殖民者到美国有很多理由。说出一个。"
+    },
+    "answers": [
+      {
+        "en": "Freedom",
+        "zh": "人身自由"
+      },
+      {
+        "en": "Political liberty",
+        "zh": "政治自由"
+      },
+      {
+        "en": "Religious freedom",
+        "zh": "宗教自由"
+      },
+      {
+        "en": "Economic opportunity",
+        "zh": "经济机遇"
+      },
+      {
+        "en": "Escape persecution",
+        "zh": "逃避迫害"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 74,
+    "special": true,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "Who lived in America before the Europeans arrived?",
+      "zh": "在欧洲殖民到来之前，何族裔栖于美国？"
+    },
+    "answers": [
+      {
+        "en": "American Indians",
+        "zh": "美洲印第安人"
+      },
+      {
+        "en": "Native Americans",
+        "zh": "土著美洲人"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 75,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "What group of people was taken and sold as slaves?",
+      "zh": "什么人群被带到美国被贩卖为奴?"
+    },
+    "answers": [
+      {
+        "en": "Africans",
+        "zh": "非洲人"
+      },
+      {
+        "en": "People from Africa",
+        "zh": "来自非洲的人"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 76,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "What war did the Americans fight to win independence from Britain?",
+      "zh": "美国人为了从英国手中赢得独立，打了哪场战争？"
+    },
+    "answers": [
+      {
+        "en": "American Revolution",
+        "zh": "美国革命"
+      },
+      {
+        "en": "The (American) Revolutionary War",
+        "zh": "(美国）革命战争"
+      },
+      {
+        "en": "War for (American) Independence",
+        "zh": "(美国）独立战争"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 77,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "Name one reason why the Americans declared independence from Britain.",
+      "zh": "请说明美国人宣布脱离英国而独立的原因之一。"
+    },
+    "answers": [
+      {
+        "en": "High taxes",
+        "zh": "高税收"
+      },
+      {
+        "en": "Taxation without representation",
+        "zh": "没有理由的税收"
+      },
+      {
+        "en": "British soldiers stayed in Americans’ houses (boarding, quartering)",
+        "zh": "英国士兵呆在美国人的房屋中（寄宿，营区）"
+      },
+      {
+        "en": "They did not have self-government",
+        "zh": "他们没有自治权"
+      },
+      {
+        "en": "Boston Massacre",
+        "zh": "波士顿大屠杀"
+      },
+      {
+        "en": "Boston Tea Party (Tea Act)",
+        "zh": "波士顿茶党（茶法）"
+      },
+      {
+        "en": "Stamp Act",
+        "zh": "邮票法"
+      },
+      {
+        "en": "Sugar Act",
+        "zh": "糖法"
+      },
+      {
+        "en": "Townshend Acts",
+        "zh": "汤申法"
+      },
+      {
+        "en": "Intolerable (Coercive) Acts",
+        "zh": "不能容忍（强制性）行为"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 78,
+    "special": true,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "Who wrote the Declaration of Independence?",
+      "zh": "谁起草了独立宣言?"
+    },
+    "answers": [
+      {
+        "en": "(Thomas) Jefferson",
+        "zh": "(托马斯）杰斐逊(Thomas)Jeﬀerson"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 79,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "When was the Declaration of Independence adopted?",
+      "zh": "独立宣言何时被采用?"
+    },
+    "answers": [
+      {
+        "en": "July 4, 1776",
+        "zh": "年月日"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 80,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "The American Revolution had many important events. Name one.",
+      "zh": "美国革命时期发生了许多重要事件。说出一个。"
+    },
+    "answers": [
+      {
+        "en": "(Battle of) Bunker Hill",
+        "zh": "邦克山（战役）"
+      },
+      {
+        "en": "Declaration of Independence",
+        "zh": "独立宣言"
+      },
+      {
+        "en": "Washington Crossing the Delaware (Battle of Trenton)",
+        "zh": "华盛顿穿越特拉华州（特伦顿战役）"
+      },
+      {
+        "en": "(Battle of) Saratoga",
+        "zh": "萨拉托加（战役）"
+      },
+      {
+        "en": "Valley Forge (Encampment)",
+        "zh": "福奇谷（营地）"
+      },
+      {
+        "en": "(Battle of) Yorktown (British surrender at Yorktown)",
+        "zh": "约克敦（战役）（约克敦英国投降）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 81,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "There were 13 original states. Name five.",
+      "zh": "最初的州有十三个。说出五个。"
+    },
+    "answers": [
+      {
+        "en": "New Hampshire",
+        "zh": "新罕布什尔州"
+      },
+      {
+        "en": "Massachusetts",
+        "zh": "马萨诸塞州"
+      },
+      {
+        "en": "Rhode Island",
+        "zh": "罗得岛州"
+      },
+      {
+        "en": "Connecticut",
+        "zh": "康涅狄格州"
+      },
+      {
+        "en": "New York",
+        "zh": "纽约州"
+      },
+      {
+        "en": "New Jersey",
+        "zh": "新泽西州"
+      },
+      {
+        "en": "Pennsylvania",
+        "zh": "宾夕法尼亚州"
+      },
+      {
+        "en": "Delaware",
+        "zh": "特拉华州"
+      },
+      {
+        "en": "Maryland",
+        "zh": "马里兰州"
+      },
+      {
+        "en": "Virginia",
+        "zh": "维珍尼亚州"
+      },
+      {
+        "en": "North Carolina",
+        "zh": "北卡罗莱纳州"
+      },
+      {
+        "en": "South Carolina",
+        "zh": "南卡罗莱纳州"
+      },
+      {
+        "en": "Georgia",
+        "zh": "佐治亚州"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 82,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "What founding document was written in 1787?",
+      "zh": "哪一创始文件是于年撰写的？"
+    },
+    "answers": [
+      {
+        "en": "(U.S.) Constitution",
+        "zh": "(美国）宪法"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 83,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "The Federalist Papers supported the passage of the U.S. Constitution. Name one of the writers.",
+      "zh": "《联邦党人文集》支持通过美国宪法。说出其中一位作者。"
+    },
+    "answers": [
+      {
+        "en": "(James) Madison",
+        "zh": "(詹姆斯）麦迪逊(James)Madison"
+      },
+      {
+        "en": "(Alexander) Hamilton",
+        "zh": "(亚历山大）汉密尔顿(Alexander)Hamilton"
+      },
+      {
+        "en": "(John) Jay",
+        "zh": "(约翰）杰伊(John)Jay"
+      },
+      {
+        "en": "Publius",
+        "zh": "普布利乌斯Publius"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 84,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "Why were the Federalist Papers important?",
+      "zh": "为什么《联邦党人文集》很重要？"
+    },
+    "answers": [
+      {
+        "en": "They helped people understand the (U.S.) Constitution.",
+        "zh": "他们帮助人们了解（美国）宪法。"
+      },
+      {
+        "en": "They supported passing the (U.S.) Constitution.",
+        "zh": "他们支持通过（美国）宪法。"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 85,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "Benjamin Franklin is famous for many things. Name one.",
+      "zh": "本杰明·富兰克林以许多事情而闻名。说出一个。"
+    },
+    "answers": [
+      {
+        "en": "Founded the first free public libraries",
+        "zh": "建立了第一批免费的公共图书馆"
+      },
+      {
+        "en": "First Postmaster General of the United States",
+        "zh": "美国第一任邮政局长"
+      },
+      {
+        "en": "Helped write the Declaration of Independence",
+        "zh": "帮助撰写了《独立宣言》"
+      },
+      {
+        "en": "Inventor",
+        "zh": "发明家"
+      },
+      {
+        "en": "U.S. diplomat",
+        "zh": "美国外交官"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 86,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "George Washington is famous for many things. Name one.",
+      "zh": "乔治华盛顿以许多事情着称。说出一个。"
+    },
+    "answers": [
+      {
+        "en": "“Father of Our Country”",
+        "zh": "“我们国家的父亲”"
+      },
+      {
+        "en": "First president of the United States",
+        "zh": "美国第一任总统"
+      },
+      {
+        "en": "General of the Continental Army",
+        "zh": "大陆军将军"
+      },
+      {
+        "en": "President of the Constitutional Convention",
+        "zh": "制宪会议主席"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 87,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "Thomas Jefferson is famous for many things. Name one.",
+      "zh": "托马斯·杰斐逊以许多事情而闻名。说出一个。"
+    },
+    "answers": [
+      {
+        "en": "Writer of the Declaration of Independence",
+        "zh": "《独立宣言》的作者"
+      },
+      {
+        "en": "Third president of the United States",
+        "zh": "美国第三任总统"
+      },
+      {
+        "en": "Doubled the size of the United States (Louisiana Purchase)",
+        "zh": "美国的规模扩大了一倍（买下路易斯安那州）"
+      },
+      {
+        "en": "First Secretary of State",
+        "zh": "一等国务卿"
+      },
+      {
+        "en": "Founded the University of Virginia",
+        "zh": "成立了弗吉尼亚大学"
+      },
+      {
+        "en": "Writer of the Virginia Statute on Religious Freedom",
+        "zh": "弗吉尼亚宗教自由法规的作者"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 88,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "James Madison is famous for many things. Name one.",
+      "zh": "詹姆斯·麦迪逊因许多事情而闻名。说出一个。"
+    },
+    "answers": [
+      {
+        "en": "“Father of the Constitution”",
+        "zh": "“宪法之父”"
+      },
+      {
+        "en": "Fourth president of the United States",
+        "zh": "美国第四任总统"
+      },
+      {
+        "en": "President during the War of 1812",
+        "zh": "1812年战争期间的总统"
+      },
+      {
+        "en": "One of the writers of the Federalist Papers",
+        "zh": "《联邦党人文集》的作者之一"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 89,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "A: Colonial Period and Independence",
+      "zh": "A: 殖民时期与独立"
+    },
+    "question": {
+      "en": "Alexander Hamilton is famous for many things. Name one.",
+      "zh": "亚历山大·汉密尔顿因许多事情而闻名。说出一个。"
+    },
+    "answers": [
+      {
+        "en": "First Secretary of the Treasury",
+        "zh": "财政部第一书记"
+      },
+      {
+        "en": "One of the writers of the Federalist Papers",
+        "zh": "联邦党人文集的作者之一"
+      },
+      {
+        "en": "Helped establish the First Bank of the United States",
+        "zh": "帮助建立了美国第一银行"
+      },
+      {
+        "en": "Aide to General George Washington",
+        "zh": "乔治·华盛顿将军的助手"
+      },
+      {
+        "en": "Member of the Continental Congress",
+        "zh": "大陆会议的成员"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 90,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "B: 1800s",
+      "zh": "B: 19世纪"
+    },
+    "question": {
+      "en": "What territory did the United States buy from France in 1803?",
+      "zh": "年美国从法国那里购买了哪块领土？"
+    },
+    "answers": [
+      {
+        "en": "Louisiana Territory",
+        "zh": "路易斯安那领土"
+      },
+      {
+        "en": "Louisiana",
+        "zh": "路易斯安那"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 91,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "B: 1800s",
+      "zh": "B: 19世纪"
+    },
+    "question": {
+      "en": "Name one war fought by the United States in the 1800s.",
+      "zh": "说出美国在十九世纪打过的一场战争。"
+    },
+    "answers": [
+      {
+        "en": "War of 1812",
+        "zh": "1812年战争"
+      },
+      {
+        "en": "Mexican-American War",
+        "zh": "美国与墨西哥战争"
+      },
+      {
+        "en": "Civil War",
+        "zh": "美国内战"
+      },
+      {
+        "en": "Spanish-American War",
+        "zh": "美西战争"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 92,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "B: 1800s",
+      "zh": "B: 19世纪"
+    },
+    "question": {
+      "en": "Name the U.S. war between the North and the South.",
+      "zh": "说出美国南北方之间的战争。"
+    },
+    "answers": [
+      {
+        "en": "The Civil War",
+        "zh": "美国内战"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 93,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "B: 1800s",
+      "zh": "B: 19世纪"
+    },
+    "question": {
+      "en": "The Civil War had many important events. Name one.",
+      "zh": "内战期间发生了许多重要事件。说出一个。"
+    },
+    "answers": [
+      {
+        "en": "(Battle of) Fort Sumter",
+        "zh": "萨姆特堡（战役）"
+      },
+      {
+        "en": "Emancipation Proclamation",
+        "zh": "解放宣言"
+      },
+      {
+        "en": "(Battle of) Vicksburg",
+        "zh": "维克斯堡（战役）"
+      },
+      {
+        "en": "(Battle of) Gettysburg",
+        "zh": "葛底斯堡（战役）"
+      },
+      {
+        "en": "Sherman’s March",
+        "zh": "谢尔曼的游行"
+      },
+      {
+        "en": "(Surrender at) Appomattox",
+        "zh": "阿波玛托克斯（投降）"
+      },
+      {
+        "en": "(Battle of) Antietam/Sharpsburg",
+        "zh": "安提坦/夏普斯堡（战役）"
+      },
+      {
+        "en": "Lincoln was assassinated.",
+        "zh": "林肯被暗杀。"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 94,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "B: 1800s",
+      "zh": "B: 19世纪"
+    },
+    "question": {
+      "en": "Abraham Lincoln is famous for many things. Name one.",
+      "zh": "亚伯拉罕·林肯以许多事情而闻名。说出一个。"
+    },
+    "answers": [
+      {
+        "en": "Freed the slaves (Emancipation Proclamation)",
+        "zh": "解放奴隶（解放宣言）"
+      },
+      {
+        "en": "Saved (or preserved) the Union",
+        "zh": "保存（或保留）联盟"
+      },
+      {
+        "en": "Led the United States during the Civil War",
+        "zh": "内战期间领导美国"
+      },
+      {
+        "en": "16th president of the United States",
+        "zh": "美国第任总统"
+      },
+      {
+        "en": "Delivered the Gettysburg Address",
+        "zh": "传递葛底斯堡演说"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 95,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "B: 1800s",
+      "zh": "B: 19世纪"
+    },
+    "question": {
+      "en": "What did the Emancipation Proclamation do?",
+      "zh": "废奴宣言”导致了什么？"
+    },
+    "answers": [
+      {
+        "en": "Freed the slaves",
+        "zh": "解放奴隶"
+      },
+      {
+        "en": "Freed slaves in the Confederacy",
+        "zh": "解放了南部邦联的奴隶"
+      },
+      {
+        "en": "Freed slaves in the Confederate states",
+        "zh": "解放了南部邦联州的奴隶"
+      },
+      {
+        "en": "Freed slaves in most Southern states",
+        "zh": "解放了南部州的奴隶"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 96,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "B: 1800s",
+      "zh": "B: 19世纪"
+    },
+    "question": {
+      "en": "What U.S. war ended slavery?",
+      "zh": "什么美国战争结束了奴隶制？"
+    },
+    "answers": [
+      {
+        "en": "The Civil War",
+        "zh": "内战"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 97,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "B: 1800s",
+      "zh": "B: 19世纪"
+    },
+    "question": {
+      "en": "What amendment says all persons born or naturalized in the United States, and subject to the jurisdiction thereof, are U.S. citizens?",
+      "zh": "哪项修正案规定，在美国出生或归化入籍且受其管辖的人都是美国公民？"
+    },
+    "answers": [
+      {
+        "en": "14th Amendment",
+        "zh": "第十四修正案"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 98,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "B: 1800s",
+      "zh": "B: 19世纪"
+    },
+    "question": {
+      "en": "When did all men get the right to vote?",
+      "zh": "什么时候所有男性获得投票权？"
+    },
+    "answers": [
+      {
+        "en": "After the Civil War",
+        "zh": "内战之后"
+      },
+      {
+        "en": "During Reconstruction",
+        "zh": "重建期间"
+      },
+      {
+        "en": "(With the) 15th Amendment",
+        "zh": "(在）第修正案"
+      },
+      {
+        "en": "1870",
+        "zh": "年"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 99,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "B: 1800s",
+      "zh": "B: 19世纪"
+    },
+    "question": {
+      "en": "Name one leader of the women’s rights movement in the 1800s.",
+      "zh": "说出一位年代妇女权利运动的领导人。"
+    },
+    "answers": [
+      {
+        "en": "Susan B. Anthony",
+        "zh": "苏珊·安东尼（SusanB.Anthony）"
+      },
+      {
+        "en": "Elizabeth Cady Stanton",
+        "zh": "伊丽莎白·卡迪·斯坦顿（ElizabethCadyStanton）"
+      },
+      {
+        "en": "Sojourner Truth",
+        "zh": "旅居者真相(SojournerTruth)"
+      },
+      {
+        "en": "Harriet Tubman",
+        "zh": "哈丽特·塔布曼（HarrietTubman）"
+      },
+      {
+        "en": "Lucretia Mott",
+        "zh": "露西缇娅·莫特（LucretiaMott）"
+      },
+      {
+        "en": "Lucy Stone",
+        "zh": "露西·斯通（LucyStone）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 100,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "Name one war fought by the United States in the 1900s.",
+      "zh": "说出美国在二十世纪打过的一场战争。"
+    },
+    "answers": [
+      {
+        "en": "World War I",
+        "zh": "一战"
+      },
+      {
+        "en": "World War II",
+        "zh": "二战"
+      },
+      {
+        "en": "Korean War",
+        "zh": "朝鲜战争"
+      },
+      {
+        "en": "Vietnam War",
+        "zh": "越战"
+      },
+      {
+        "en": "(Persian) Gulf War",
+        "zh": "(波斯)湾战争"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 101,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "Why did the United States enter World War I?",
+      "zh": "为什么美国要参加第一次世界大战？"
+    },
+    "answers": [
+      {
+        "en": "Because Germany attacked U.S. (civilian) ships",
+        "zh": "因为德国袭击了美国（民用）舰船"
+      },
+      {
+        "en": "To support the Allied Powers (England, France, Italy, and Russia)",
+        "zh": "为了协约国（英格兰，法国，意大利和俄罗斯）"
+      },
+      {
+        "en": "To oppose the Central Powers (Germany, Austria-Hungary, the Ottoman Empire, and Bulgaria)",
+        "zh": "为了反对同盟国（德国，奥匈帝国，奥斯曼帝国和保加利亚）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 102,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "When did all women get the right to vote?",
+      "zh": "什么时候所有女性获得选举权？"
+    },
+    "answers": [
+      {
+        "en": "1920",
+        "zh": "年"
+      },
+      {
+        "en": "After World War I",
+        "zh": "第一次世界大战后"
+      },
+      {
+        "en": "(With the) 19th Amendment",
+        "zh": "(在）第次修订"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 103,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "What was the Great Depression?",
+      "zh": "什么是大萧条？"
+    },
+    "answers": [
+      {
+        "en": "Longest economic recession in modern history",
+        "zh": "现代历史上持续时间最长的经济衰退"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 104,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "When did the Great Depression start?",
+      "zh": "大萧条是什么时候开始的？"
+    },
+    "answers": [
+      {
+        "en": "The Great Crash (1929)",
+        "zh": "大崩盘(1929)"
+      },
+      {
+        "en": "Stock market crash of 1929",
+        "zh": "年股灾"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 105,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "Who was president during the Great Depression and World War II?",
+      "zh": "经济大萧条和二战期间谁是总统?"
+    },
+    "answers": [
+      {
+        "en": "(Franklin) Roosevelt",
+        "zh": "(富兰克林）罗斯福(Franklin)Roosevelt"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 106,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "Why did the United States enter World War II?",
+      "zh": "美国为什么要参加第二次世界大战？"
+    },
+    "answers": [
+      {
+        "en": "(Bombing of) Pearl Harbor",
+        "zh": "(轰炸）珍珠港"
+      },
+      {
+        "en": "Japanese attacked Pearl Harbor",
+        "zh": "日军袭击珍珠港"
+      },
+      {
+        "en": "To support the Allied Powers (England, France, and Russia)",
+        "zh": "为了支持同盟国（英格兰，法国和俄罗斯）"
+      },
+      {
+        "en": "To oppose the Axis Powers (Germany, Italy, and Japan)",
+        "zh": "为了反对轴心国（德国，意大利和日本）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 107,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "Dwight Eisenhower is famous for many things. Name one.",
+      "zh": "德怀特·艾森豪威尔因许多事情而闻名。说出一个。"
+    },
+    "answers": [
+      {
+        "en": "General during World War II",
+        "zh": "第二次世界大战期间的将军"
+      },
+      {
+        "en": "President at the end of (during) the Korean War",
+        "zh": "朝鲜战争（期间）战后担任总统"
+      },
+      {
+        "en": "34th president of the United States",
+        "zh": "美国第任总统"
+      },
+      {
+        "en": "Signed the Federal-Aid Highway Act of 1956 (Created the Interstate System)",
+        "zh": "签署了年《联邦援助公路法》（建立了州际体系）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 108,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "Who was the United States’ main rival during the Cold War?",
+      "zh": "冷战期间美国的主要竞争对手是谁？"
+    },
+    "answers": [
+      {
+        "en": "Soviet Union",
+        "zh": "苏联"
+      },
+      {
+        "en": "USSR",
+        "zh": "苏维埃社会主义联盟"
+      },
+      {
+        "en": "Russia",
+        "zh": "俄罗斯"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 109,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "During the Cold War, what was one main concern of the United States?",
+      "zh": "在冷战期间，美国的主要关注点是什么？"
+    },
+    "answers": [
+      {
+        "en": "Communism",
+        "zh": "共产主义"
+      },
+      {
+        "en": "Nuclear war",
+        "zh": "核战争"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 110,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "Why did the United States enter the Korean War?",
+      "zh": "美国为什么参加朝鲜战争？"
+    },
+    "answers": [
+      {
+        "en": "To stop the spread of communism",
+        "zh": "制止共产主义的传播"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 111,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "Why did the United States enter the Vietnam War?",
+      "zh": "美国为什么要参加越南战争？"
+    },
+    "answers": [
+      {
+        "en": "To stop the spread of communism",
+        "zh": "制止共产主义的传播"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 112,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "What did the civil rights movement do?",
+      "zh": "民权运动做了什么？"
+    },
+    "answers": [
+      {
+        "en": "Fought to end racial discrimination",
+        "zh": "争取终结种族歧视"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 113,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "Martin Luther King, Jr. is famous for many things. Name one.",
+      "zh": "马丁路德金因许多事情而闻名。说出一个。"
+    },
+    "answers": [
+      {
+        "en": "Fought for civil rights",
+        "zh": "争取民权"
+      },
+      {
+        "en": "Worked for equality for all Americans",
+        "zh": "为全美平等而努力"
+      },
+      {
+        "en": "Worked to ensure that people would “not be judged by the color of their skin, but by the contentof their character”",
+        "zh": "努力确保人们\"不被以肤色而以性格来判断\""
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 114,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "Why did the United States enter the Persian Gulf War?",
+      "zh": "美国为什么要参加波斯湾战争？"
+    },
+    "answers": [
+      {
+        "en": "To force the Iraqi military from Kuwait",
+        "zh": "为了迫使伊拉克从科威特退兵"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 115,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "What major event happened on September 11, 2001 in the United States?",
+      "zh": "年月日，美国国土上发生了什么重大事件?"
+    },
+    "answers": [
+      {
+        "en": "Terrorists attacked the United States",
+        "zh": "恐怖分子袭击了美国"
+      },
+      {
+        "en": "Terrorists took over two planes and crashed them into the World Trade Center in New York City",
+        "zh": "恐怖分子控制了两架飞机，将其坠毁到纽约市世界贸易中心"
+      },
+      {
+        "en": "Terrorists took over a plane and crashed into the Pentagon in Arlington, Virginia",
+        "zh": "恐怖分子控制了一架飞机，并坠入了弗吉尼亚州阿灵顿的五角大楼"
+      },
+      {
+        "en": "Terrorists took over a plane originally aimed at Washington, D.C., and crashed in a field in Pennsylvania",
+        "zh": "恐怖分子控制了最初瞄准华盛顿特区的飞机，在宾夕法尼亚州的一个区域坠毁"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 116,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "Name one U.S. military conflict after the September 11, 2001 attacks.",
+      "zh": "说出一个在年月日的袭击之后的美国军事冲突。"
+    },
+    "answers": [
+      {
+        "en": "(Global) War on Terror",
+        "zh": "(全球）反恐战争"
+      },
+      {
+        "en": "War in Afghanistan",
+        "zh": "阿富汗战争"
+      },
+      {
+        "en": "War in Iraq",
+        "zh": "伊拉克战争"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 117,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "Name one American Indian tribe in the United States.",
+      "zh": "说出一个在美国的美洲印第安人部落。"
+    },
+    "answers": [
+      {
+        "en": "Apache",
+        "zh": "阿帕奇"
+      },
+      {
+        "en": "Blackfeet",
+        "zh": "黑爪"
+      },
+      {
+        "en": "Cayuga",
+        "zh": "卡约加"
+      },
+      {
+        "en": "Cherokee",
+        "zh": "切诺基"
+      },
+      {
+        "en": "Cheyenne",
+        "zh": "夏安"
+      },
+      {
+        "en": "Chippewa",
+        "zh": "奇佩瓦"
+      },
+      {
+        "en": "Choctaw",
+        "zh": "乔克托"
+      },
+      {
+        "en": "Creek",
+        "zh": "克里克"
+      },
+      {
+        "en": "Crow",
+        "zh": "乌鸦"
+      },
+      {
+        "en": "Hopi",
+        "zh": "霍皮"
+      },
+      {
+        "en": "Huron",
+        "zh": "休伦"
+      },
+      {
+        "en": "Inupiat",
+        "zh": "伊努皮亚特"
+      },
+      {
+        "en": "Lakota",
+        "zh": "拉科塔"
+      },
+      {
+        "en": "Mohawk",
+        "zh": "莫霍克族"
+      },
+      {
+        "en": "Mohegan",
+        "zh": "莫黑根"
+      },
+      {
+        "en": "Navajo",
+        "zh": "那瓦霍"
+      },
+      {
+        "en": "Oneida",
+        "zh": "奥尼达"
+      },
+      {
+        "en": "Onondaga",
+        "zh": "奥内达加"
+      },
+      {
+        "en": "Pueblo",
+        "zh": "普韦布洛"
+      },
+      {
+        "en": "Seminole",
+        "zh": "塞米诺尔"
+      },
+      {
+        "en": "Seneca",
+        "zh": "塞内卡"
+      },
+      {
+        "en": "Shawnee",
+        "zh": "肖尼"
+      },
+      {
+        "en": "Sioux",
+        "zh": "苏"
+      },
+      {
+        "en": "Teton",
+        "zh": "特顿"
+      },
+      {
+        "en": "TuscaroraFor a complete list of tribes, please visit bia.gov.",
+        "zh": "图斯卡洛拉有关部落的完整列表，请访问bia.gov。"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 118,
+    "special": false,
+    "category": {
+      "en": "AMERICAN HISTORY",
+      "zh": "美国历史"
+    },
+    "section": {
+      "en": "C: Recent American History and Other Important Historical Information",
+      "zh": "C: 近代美国历史与其他重要历史信息"
+    },
+    "question": {
+      "en": "Name one example of an American innovation.",
+      "zh": "举一个美国创新的例子。"
+    },
+    "answers": [
+      {
+        "en": "Light bulb",
+        "zh": "灯泡"
+      },
+      {
+        "en": "Automobile (cars, internal combustion engine)",
+        "zh": "汽车（汽车、内燃机）"
+      },
+      {
+        "en": "Skyscrapers",
+        "zh": "摩天大楼"
+      },
+      {
+        "en": "Airplane",
+        "zh": "飞机"
+      },
+      {
+        "en": "Assembly line",
+        "zh": "装配线"
+      },
+      {
+        "en": "Landing on the moon",
+        "zh": "登月"
+      },
+      {
+        "en": "Integrated circuit (IC)",
+        "zh": "集成电路（IC）"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 119,
+    "special": false,
+    "category": {
+      "en": "SYMBOLS AND HOLIDAYS",
+      "zh": "象征与节日"
+    },
+    "section": {
+      "en": "A: Symbols",
+      "zh": "A: 象征"
+    },
+    "question": {
+      "en": "What is the capital of the United States?",
+      "zh": "美国的首都在哪"
+    },
+    "answers": [
+      {
+        "en": "Washington, D.C.",
+        "zh": "华盛顿特区(Washington,D.C.)"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 120,
+    "special": false,
+    "category": {
+      "en": "SYMBOLS AND HOLIDAYS",
+      "zh": "象征与节日"
+    },
+    "section": {
+      "en": "A: Symbols",
+      "zh": "A: 象征"
+    },
+    "question": {
+      "en": "Where is the Statue of Liberty?",
+      "zh": "自由女神像在哪?"
+    },
+    "answers": [
+      {
+        "en": "New York (Harbor)",
+        "zh": "纽约(港)"
+      },
+      {
+        "en": "Liberty Island [Also acceptable are New Jersey, near New York City, and on the Hudson (River).]",
+        "zh": "自由岛[新泽西，纽约市附近，或哈得孙河上，答案都可以接受。]"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 121,
+    "special": false,
+    "category": {
+      "en": "SYMBOLS AND HOLIDAYS",
+      "zh": "象征与节日"
+    },
+    "section": {
+      "en": "A: Symbols",
+      "zh": "A: 象征"
+    },
+    "question": {
+      "en": "Why does the flag have 13 stripes?",
+      "zh": "为什么国旗上有十三条杠?"
+    },
+    "answers": [
+      {
+        "en": "(Because there were) 13 original colonies",
+        "zh": "因为最初有十三个殖民地"
+      },
+      {
+        "en": "(Because the stripes) represent the original colonies",
+        "zh": "因为杠代表最初的殖民地"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 122,
+    "special": false,
+    "category": {
+      "en": "SYMBOLS AND HOLIDAYS",
+      "zh": "象征与节日"
+    },
+    "section": {
+      "en": "A: Symbols",
+      "zh": "A: 象征"
+    },
+    "question": {
+      "en": "Why does the flag have 50 stars?",
+      "zh": "为什么国旗上有五十颗星?"
+    },
+    "answers": [
+      {
+        "en": "(Because there is) one star for each state",
+        "zh": "因为一颗星一个州"
+      },
+      {
+        "en": "(Because) each star represents a state",
+        "zh": "因为每一颗星代表一个州"
+      },
+      {
+        "en": "(Because there are) 50 states",
+        "zh": "因为有五十个州"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 123,
+    "special": false,
+    "category": {
+      "en": "SYMBOLS AND HOLIDAYS",
+      "zh": "象征与节日"
+    },
+    "section": {
+      "en": "A: Symbols",
+      "zh": "A: 象征"
+    },
+    "question": {
+      "en": "What is the name of the national anthem?",
+      "zh": "国歌的名字是什么?"
+    },
+    "answers": [
+      {
+        "en": "The Star-Spangled Banner",
+        "zh": "“星条旗之歌”"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 124,
+    "special": false,
+    "category": {
+      "en": "SYMBOLS AND HOLIDAYS",
+      "zh": "象征与节日"
+    },
+    "section": {
+      "en": "A: Symbols",
+      "zh": "A: 象征"
+    },
+    "question": {
+      "en": "The Nation’s first motto was “E Pluribus Unum.” What does that mean?",
+      "zh": "国家的第一个座右铭是“EPluribusUnum”。那是什么意思？"
+    },
+    "answers": [
+      {
+        "en": "Out of many, one",
+        "zh": "众多人中"
+      },
+      {
+        "en": "We all become one",
+        "zh": "我们合而为一"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 125,
+    "special": false,
+    "category": {
+      "en": "SYMBOLS AND HOLIDAYS",
+      "zh": "象征与节日"
+    },
+    "section": {
+      "en": "B: Holidays",
+      "zh": "B: 节日"
+    },
+    "question": {
+      "en": "What is Independence Day?",
+      "zh": "什么是独立日？"
+    },
+    "answers": [
+      {
+        "en": "A holiday to celebrate U.S. independence (from Britain)",
+        "zh": "庆祝美国独立的假期（来自英国）"
+      },
+      {
+        "en": "The country’s birthday",
+        "zh": "国家的生日"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 126,
+    "special": false,
+    "category": {
+      "en": "SYMBOLS AND HOLIDAYS",
+      "zh": "象征与节日"
+    },
+    "section": {
+      "en": "B: Holidays",
+      "zh": "B: 节日"
+    },
+    "question": {
+      "en": "Name three national U.S. holidays.",
+      "zh": "说出三个美国全国节日。"
+    },
+    "answers": [
+      {
+        "en": "New Year’s Day",
+        "zh": "元旦"
+      },
+      {
+        "en": "Martin Luther King, Jr. Day",
+        "zh": "马丁·路德·金纪念日"
+      },
+      {
+        "en": "Presidents Day (Washington’s Birthday)",
+        "zh": "总统日（华盛顿诞辰）"
+      },
+      {
+        "en": "Memorial Day",
+        "zh": "阵亡将士纪念日"
+      },
+      {
+        "en": "Juneteenth",
+        "zh": "六月节"
+      },
+      {
+        "en": "Independence Day",
+        "zh": "独立日"
+      },
+      {
+        "en": "Labor Day",
+        "zh": "劳动节"
+      },
+      {
+        "en": "Columbus Day",
+        "zh": "哥伦布日"
+      },
+      {
+        "en": "Veterans Day",
+        "zh": "退伍军人节"
+      },
+      {
+        "en": "Thanksgiving Day",
+        "zh": "感恩节"
+      },
+      {
+        "en": "Christmas Day",
+        "zh": "圣诞节"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 127,
+    "special": false,
+    "category": {
+      "en": "SYMBOLS AND HOLIDAYS",
+      "zh": "象征与节日"
+    },
+    "section": {
+      "en": "B: Holidays",
+      "zh": "B: 节日"
+    },
+    "question": {
+      "en": "What is Memorial Day?",
+      "zh": "什么是阵亡将士纪念日？"
+    },
+    "answers": [
+      {
+        "en": "A holiday to honor soldiers who died in military service",
+        "zh": "纪念在兵役中丧生的士兵的假期"
+      }
+    ],
+    "is_dynamic": false
+  },
+  {
+    "id": 128,
+    "special": false,
+    "category": {
+      "en": "SYMBOLS AND HOLIDAYS",
+      "zh": "象征与节日"
+    },
+    "section": {
+      "en": "B: Holidays",
+      "zh": "B: 节日"
+    },
+    "question": {
+      "en": "What is Veterans Day?",
+      "zh": "什么是退伍军人节？"
+    },
+    "answers": [
+      {
+        "en": "A holiday to honor people in the (U.S.) military",
+        "zh": "纪念（美国军事人员的假期）"
+      },
+      {
+        "en": "A holiday to honor people who have served (in the U.S. military)",
+        "zh": "纪念（在美军中）服役过的人的假期"
+      }
+    ],
+    "is_dynamic": false
+  }
+]
